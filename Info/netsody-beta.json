@@ -73,7 +73,7 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "f7372ad3c3d18ed4d342fd1bdf12d7bfe2da1036",
+  "tap_git_head": "8e77747155640169f91bcff4821e2e4810716e1a",
   "ruby_source_path": "Formula/netsody-beta.rb",
   "ruby_source_checksum": {
     "sha256": "5240143ebdf6f8f2c6b5449b4b1e988c77f1df95ce1f5e3b144159cb3ff517e0"
