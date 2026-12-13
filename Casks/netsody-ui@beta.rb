@@ -16,7 +16,7 @@ cask "netsody-ui@beta" do
   desc "Graphical interface for Netsody Zero Trust Network Access"
   homepage "https://netsody.io/"
 
-  depends_on formula: "netsody"
+  depends_on formula: "netsody-beta"
   depends_on :macos
 
   app "Netsody UI.app"
