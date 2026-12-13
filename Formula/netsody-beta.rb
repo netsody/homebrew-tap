@@ -6,12 +6,12 @@ class NetsodyBeta < Formula
   on_macos do
     on_arm do
       url "https://download.netsody.io/binaries/macos-arm64/1.0.0-rc.5/netsody"
-      sha256 "a60cd25a0b79b30390bf40c9020a1504e9f7703682a120c9f50952d1978eecaa"
+      sha256 "374390f04d6d3dd95dbcc1ff1f2b966242f86f57275bf8e181cccef8907b960d"
     end
 
     on_intel do
       url "https://download.netsody.io/binaries/macos-amd64/1.0.0-rc.5/netsody"
-      sha256 "8c96691752e5f046ca2771c5d9301845811c85547d9b192ddb612be3c9e9bc22"
+      sha256 "4cbf5691130f8d79a7b737280d2dab7a54931428304d63dd4753f42c9d65c2a8"
     end
   end
 
@@ -19,17 +19,17 @@ class NetsodyBeta < Formula
     on_intel do
       if Hardware::CPU.is_64_bit?
         url "https://download.netsody.io/binaries/linux-amd64/1.0.0-rc.5/netsody"
-        sha256 "e0c3b7984bd722e3570cb1437051dac77d5e142c0107b2e80dfeeda4a5e3b0e6"
+        sha256 "aeaa3cf9fc059ea316945a9af26fc3861eda4f902ccf5867aa48a246c78ebed5"
       end
     end
 
     on_arm do
       if Hardware::CPU.is_64_bit?
         url "https://download.netsody.io/binaries/linux-arm64/1.0.0-rc.5/netsody"
-        sha256 "5fc3f250004a93b700620a72d258df3bcdf8661c2576c39007f9c59b29af4655"
+        sha256 "5effe0896b8e91b15c9d7cc0e8244124e8199c2c3dbc355469fb597ab3fded8e"
       else
         url "https://download.netsody.io/binaries/linux-armv7/1.0.0-rc.5/netsody"
-        sha256 "b1372dba32b97cbfcf0552a9254819ca6a85ad9f1bfaea18acedbe87e44599d8"
+        sha256 "fca2c6237a0d7c483b52f2126983fe81e57674dc0dd5b5982c0d77197a2b4766"
       end
     end
   end
