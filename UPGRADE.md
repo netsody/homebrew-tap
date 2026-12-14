@@ -3,9 +3,9 @@
 ## Netsody Agent
 `brew upgrade netsody/tap/netsody`
 
-### Repair an rc.4 LaunchDaemon after upgrading to rc.5 (macOS)
+### Repair a 1.0.0-rc.4 LaunchDaemon after upgrading to 1.0.0-rc.5 (macOS)
 
-If your existing service was installed with rc.4, its LaunchDaemon may still pass the `--token` option that rc.5 no longer accepts.
+If your existing service was installed with 1.0.0-rc.4, its LaunchDaemon may still pass the `--token` option that 1.0.0-rc.5 no longer accepts.
 After the upgrade, the service can exit with code 2 and report `unexpected argument '--token' found`.
 Reinstalling the `netsody-beta` formula alone does not replace the existing LaunchDaemon definition.
 

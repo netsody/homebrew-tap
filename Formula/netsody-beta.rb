@@ -44,10 +44,10 @@ class NetsodyBeta < Formula
 
   def caveats
     <<~EOS
-      If you upgrade from rc.4 or earlier with an existing external root LaunchDaemon,
+      If you upgrade from 1.0.0-rc.4 or earlier with an existing external root LaunchDaemon,
       the old `--token` option may require removing and recreating the service.
       Reinstalling this formula alone is not enough. See:
-        https://github.com/netsody/homebrew-tap/blob/master/UPGRADE.md#repair-an-rc4-launchdaemon-after-upgrading-to-rc5-macos
+        https://github.com/netsody/homebrew-tap/blob/master/UPGRADE.md#repair-a-100-rc4-launchdaemon-after-upgrading-to-100-rc5-macos
     EOS
   end
 
