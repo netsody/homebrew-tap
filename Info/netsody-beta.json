@@ -53,7 +53,7 @@
     "both install `netsody` binaries"
   ],
   "link_overwrite": [],
-  "caveats": null,
+  "caveats": "If you upgrade from 1.0.0-rc.4 or earlier with an existing external root LaunchDaemon,\nthe old `--token` option may require removing and recreating the service.\nReinstalling this formula alone is not enough. See:\n  https://github.com/netsody/homebrew-tap/blob/master/UPGRADE.md#repair-a-100-rc4-launchdaemon-after-upgrading-to-100-rc5-macos\n",
   "installed": [],
   "linked_keg": null,
   "pinned": false,
@@ -73,9 +73,9 @@
   "post_install_steps": [],
   "post_install_defined": false,
   "service": null,
-  "tap_git_head": "66e12d8c5180e1810bfdb2bc6af51eb66c1574e5",
+  "tap_git_head": "88b73fbc44021edde58cdef5c744a0c417b5678e",
   "ruby_source_path": "Formula/netsody-beta.rb",
   "ruby_source_checksum": {
-    "sha256": "ed6369c7d372c92aa36a8af7a7b2091668ede8672a98fdb1332edcec0f59fb66"
+    "sha256": "bd515a522780b5396444bb2a79ca16296ab4bc2bfb9d09718e6ec1485e67589d"
   }
 }
