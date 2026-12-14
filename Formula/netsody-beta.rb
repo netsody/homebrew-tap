@@ -42,6 +42,15 @@ class NetsodyBeta < Formula
     bin.install "netsody"
   end
 
+  def caveats
+    <<~EOS
+      If you upgrade from rc.4 or earlier with an existing external root LaunchDaemon,
+      the old `--token` option may require removing and recreating the service.
+      Reinstalling this formula alone is not enough. See:
+        https://github.com/netsody/homebrew-tap/blob/master/UPGRADE.md#repair-an-rc4-launchdaemon-after-upgrading-to-rc5-macos
+    EOS
+  end
+
   test do
     # Check that the netsody version command executes successfully
     system "#{bin}/netsody", "version"
